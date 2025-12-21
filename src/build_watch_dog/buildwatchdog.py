@@ -433,4 +433,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    raise SystemExit(main())
