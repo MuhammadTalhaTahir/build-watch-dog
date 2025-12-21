@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "build-watch-dog"
+version = "0.1.1"
+description = "A CLI tool to monitor AWS CodeBuild jobs in real-time with a beautiful terminal interface and desktop notifications"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Muhammad Talha Tahir", email = "mtalhatahir2001@gmail.com" },
+  { name = "Sana Ullah", email = "Sk.OfficialMail1@gmail.com"}
+]
+dependencies = [
+  "markdown-it-py==4.0.0",
+  "mdurl==0.1.2",
+  "Pygments==2.19.2",
+  "rich==14.2.0"
+
+]
+
+[project.urls]
+Homepage = "https://github.com/MuhammadTalhaTahir/build-watch-dog"
+
+[project.scripts]
+build-watch-dog = "build_watch_dog.buildwatchdog:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
